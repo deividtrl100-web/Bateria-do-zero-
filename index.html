@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Começando do zero na bateria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#000;color:#fff;overflow-x:hidden}
+    section{padding:80px 10%}
+    h1,h2,h3{text-align:center;margin-bottom:30px}
+    p{text-align:center;line-height:1.8;font-size:1.05rem}
+
+    .hero{min-height:100vh;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1511379938547-c1f69419868d') center/cover no-repeat;display:flex;align-items:center;justify-content:center}
+    .hero h1{font-size:3rem;animation:float 3s ease-in-out infinite}
+
+    .card{background:#111;border-radius:20px;padding:40px;max-width:900px;margin:auto;box-shadow:0 0 25px rgba(255,255,255,.05)}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;margin-top:40px}
+    .box{background:#111;border-radius:20px;padding:35px;text-align:center;transition:.4s}
+    .box:hover{transform:translateY(-10px);box-shadow:0 0 30px rgba(255,255,255,.15)}
+
+    .btn{display:inline-block;margin-top:20px;padding:15px 30px;border-radius:50px;background:#25D366;color:#fff;font-weight:600;text-decoration:none;transition:.3s}
+    .btn:hover{transform:scale(1.08);box-shadow:0 0 20px rgba(37,211,102,.6)}
+
+    .obs{background:#0b0b0b;border-top:1px solid #222}
+    .frase{margin-top:40px;font-style:italic;opacity:.85;text-align:center}
+
+    .reveal{opacity:0;transform:translateY(40px);transition:1s}
+    .reveal.active{opacity:1;transform:none}
+
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    @media(max-width:768px){.hero h1{font-size:2.2rem}section{padding:60px 8%}}
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <h1>Começando do zero na bateria</h1>
+</section>
+
+<section class="reveal">
+  <h2>Sobre mim</h2>
+  <div class="card">
+    <p>Meu nome é <strong>Davi Tarlis de Lima</strong>, tenho 21 anos e sou músico há mais de 10 anos.<br><br>
+    Atuo como baterista da Igreja Novo Reino e tenho como objetivo ajudar você a evoluir musicalmente com técnica, sensibilidade e criatividade.<br><br>
+    Quero te ajudar a entender, praticar e desenvolver as habilidades necessárias para se tornar um ótimo artista e transmitir presença no palco.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>O que você vai aprender?</h2>
+  <div class="grid">
+    <div class="box"><h3>Teoria musical básica</h3><p>Entenda música desde o início.</p></div>
+    <div class="box"><h3>Leitura de partitura</h3><p>Leia e interprete com segurança.</p></div>
+    <div class="box"><h3>Rudimentos e ritmos</h3><p>Base técnica sólida.</p></div>
+    <div class="box"><h3>Estudo de músicas</h3><p>Prática aplicada com músicas reais.</p></div>
+    <div class="box"><h3>Criatividade</h3><p>Crie viradas e grooves próprios.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Horários disponíveis</h2>
+  <div class="card">
+    <p>Segunda a sábado: <strong>20h00 às 21h00</strong></p>
+    <p>Domingo: <strong>09h00 às 10h30</strong></p>
+    <p><em>(Sujeito a alterações)</em></p>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Planos de aula</h2>
+  <div class="grid">
+    <div class="box">
+      <h3>Pacote mensal</h3>
+      <p>Acompanhamento contínuo.</p>
+      <a class="btn" href="https://wa.me/5511974542648?text=Olá!%20Tenho%20interesse%20no%20PACOTE%20MENSAL%20de%20bateria." target="_blank">Escolher pacote</a>
+    </div>
+    <div class="box">
+      <h3>Pacote semanal</h3>
+      <p>Aulas flexíveis.</p>
+      <a class="btn" href="https://wa.me/5511974542648?text=Olá!%20Tenho%20interesse%20no%20PACOTE%20SEMANAL%20de%20bateria." target="_blank">Escolher pacote</a>
+    </div>
+  </div>
+</section>
+
+<section class="obs reveal">
+  <h2>Observações</h2>
+  <p>Qualquer dúvida entre em contato pelo WhatsApp.</p><br>
+  <a class="btn" href="https://wa.me/5511974542648?text=Olá!%20Quero%20mais%20informações%20sobre%20as%20aulas%20de%20bateria." target="_blank">📱 WhatsApp: 11 97454-2648</a>
+  <p class="frase">“Se você não tentar, nunca vai alcançar.”</p>
+</section>
+
+<script>
+const r=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>{
+  r.forEach(e=>{
+    if(e.getBoundingClientRect().top<window.innerHeight-100){
+      e.classList.add('active')
+    }
+  })
+});
+</script>
+
+</body>
+</html>
